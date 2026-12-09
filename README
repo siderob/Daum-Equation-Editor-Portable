@@ -1,46 +1,27 @@
-Daum Equation Editor.
+# Daum Equation Editor Portable (Offline Windows App)
 
-You can quickly edit and make a beautiful formula just to click!
+Run the classic **Daum Equation Editor** offline on Windows without Adobe Flash errors or Chrome Web Store deprecation issues. 
 
-* New in version 1.2.128 
+This PortableApps package bundles the open-source Daum Equation Editor with a standalone, offline-configured portable build of the Basilisk browser (with built-in legacy Flash support) and custom UI styling—allowing you to launch the original visual LaTeX equation editor in its own native desktop window.
 
- Change embed font.
+## Download & Installation
+1. Download the latest `.paf.exe` installer from the **[Releases](../../releases)** page.
+2. Run the installer and select your PortableApps directory or any local folder on Windows.
+3. Launch **DaumEquationEditorPortable.exe** to start building equations completely offline.
 
-* New in version 1.2.126
+*(Note: The bundled browser runtime is locked down strictly for running the local Daum Equation Editor interface offline.)*
 
- Support Non-English keyboard layout.( thanks to Kai Noack )
+---
 
-* Features
+## Original Daum Equation Editor Features
+* Create math and science formulas with point-and-click visual symbol toolbars.
+* Edit formulas directly using the live **TeX / LaTeX** input editor.
+* Customize formula font size and layout.
+* Export and save equations to your PC as **PNG images** or **text files**.
+* Full copy-and-paste support and built-in task history.
 
- YouTube http://www.youtube.com/watch?v=eRqh6WSz4g8
- Create formulas with the click of a button.
- Create formulas with TeX input editor. ( latex )
- Changing the size and layout of the formula.
- Images created with a formula to save to your PC.
- text files created with a formula to save to your PC.
- Support common text input.
- Support copy and paste.
- Support task history.
+---
 
-* Reviews
-
- http://cain.blogspot.kr/2012/01/daum-equation-editor.html
- http://www.geektips.info/2012/01/edit-equations-browser-daum-equation-editor/
- http://www.chintansfamily.co.in/2012/04/daum-equation-editor-create-edit.html
- http://paulhami.edublogs.org/2012/06/30/daum-equation-editor-for-google-chrome-online-or-offline/
- http://www.vocescuola.it/2012/07/02/daum-equation-editor-per-google-chrome-online-o-offline/
- http://1oholargou.wordpress.com/2012/01/13/daum-equation-editor/
-
-* CAUTION
-
- YOU CAN USE THIS APP. FOR EDUCATIONAL  & FREE PURPOSES ONLY!
-
-* Links
- Chrome WebStore https://chrome.google.com/webstore/detail/dinfmiceliiomokeofbocegmacmagjhe
- Pix - Photo retouching tool https://www.facebook.com/pixmixer
-
-* Feedback
-
- We are always waiting for your opinions.
- contact us : daumftdev@gmail.com
-
+## Credits & Original Project
+* **Original Application:** [daumftdev/DaumEquationEditor](https://github.com) (Licensed for free and educational purposes)
+* **PortableApps Discussion & Support:** [PortableApps.com Forum Thread](https://portableapps.com)
